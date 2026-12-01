@@ -8,7 +8,7 @@
 [![codecov](https://codecov.io/gh/The-Strategy-Unit/tpma-explorer/branch/main/graph/badge.svg)](https://codecov.io/gh/The-Strategy-Unit/tpma-explorer)
 <!-- badges: end -->
 
-A web app to explore opportunities to reduce hospital care via Types of Potentially-Mitigatable Activity (TPMAs).
+A web app to explore opportunities to reduce hospital care via OpenPlan's Types of Potentially-Mitigatable Activity (TPMAs).
 
 The app is [deployed openly to Posit Connect](https://connect.strategyunitwm.nhs.uk/tpma-explorer/) with no access requirements.
 Developers can also access [a development version](https://connect.strategyunitwm.nhs.uk/tpma-explorer-dev/) of the app.
@@ -52,7 +52,6 @@ Underlying data is generated via the NHP inputs-data pipeline in [the nhp_data r
 
 Supporting data files, such as lookups, are stored in `inst/`.
 Peers data is fetched from [the OpenPlan API](https://openplan-api-dev.azurewebsites.net/docs).
-
 
 #### Version
 

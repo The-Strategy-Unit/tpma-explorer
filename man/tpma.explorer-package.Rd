@@ -6,7 +6,7 @@
 \alias{tpma.explorer-package}
 \title{tpma.explorer: Explore Opportunities to Reduce Hospital Care}
 \description{
-A Shiny-app-in-a-package to explore data related to Types of Potentially-Mitigatable Activity (TPMAs) with the goal of finding opportunities to reduce hospital care.
+A Shiny-app-in-a-package to explore data related to OpenPlan's Types of Potentially-Mitigatable Activity (TPMAs) with the goal of finding opportunities to reduce hospital care.
 }
 \seealso{
 Useful links:
