@@ -60,8 +60,10 @@
                     <div class="bslib-grid-item bslib-gap-spacing html-fill-container">
                       <div class="card bslib-card bslib-mb-spacing bslib-card-input html-fill-item html-fill-container" data-bslib-card-init data-require-bs-caller="card()" data-require-bs-version="5" id="card_overview_intro">
                         <div class="card-header bslib-gap-spacing">Purpose</div>
-                        <div class="card-body bslib-gap-spacing html-fill-item html-fill-container" style="margin-top:auto;margin-bottom:auto;flex:1 1 auto;"><p>The Government’s <a href="https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future">10-Year Plan for Health</a> sets an ambition to reduce reliance on hospitals and deliver care closer to where people live. But which forms of hospital care might be avoided or transferred into community settings? And how much hospital activity can be avoided?</p>
-      <p>By reviewing the evidence, talking to clinicians, and analysing data, we have identified 34 <strong>Types of Potentially-Mitigatable Activity</strong> (TPMAs).</p>
+                        <div class="card-body bslib-gap-spacing html-fill-item html-fill-container" style="margin-top:auto;margin-bottom:auto;flex:1 1 auto;"><p>The Government’s <a href="https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future">10-Year Plan for Health</a> sets an ambition to reduce reliance on hospitals and deliver care closer to where people live.
+      But which forms of hospital care might be avoided or transferred into community settings?
+      And how much hospital activity can be avoided?</p>
+      <p>We reviewed evidence, talked to clinicians and analysed data to identify 34 <strong>Types of Potentially-Mitigatable Activity</strong> (TPMAs) while developing <a href="https://connect.strategyunitwm.nhs.uk/nhp/project_information/">the OpenPlan hospital demand model</a>.</p>
       <p>These include care delivered in inpatient wards <span class="badge rounded-pill" style="background-color:#330072;color:white;">IP</span>, outpatient clinics <span class="badge rounded-pill" style="background-color:#00A499;color:white;">OP</span> and accident and emergency departments <span class="badge rounded-pill" style="background-color:#ED8B00;color:white;">A&amp;E</span>.</p>
       <p>This activity can be mitigated through four <strong>mechanisms</strong>: prevention, de-adoption, redirection/substitution and hospital efficiency.</p>
       <p>This tool allows you to explore these TPMAs: to see the level of these activities in your area or hospital, or examine trends and geographical variation.</p>
@@ -181,7 +183,7 @@
                         <div class="card-header bslib-gap-spacing">Make suggestions</div>
                         <div class="card-body bslib-gap-spacing html-fill-item html-fill-container" style="margin-top:auto;margin-bottom:auto;flex:1 1 auto;"><p>This app is in continuous development.
       You can provide general feedback by clicking ‘Give feedback’ in the top-right.</p>
-      <p><a href="https://www.strategyunitwm.nhs.uk/">The Strategy Unit</a> has established a formal process to review, update, and maintain the set of TPMAs used in this app and <a href="https://www.strategyunitwm.nhs.uk/new-hospital-programme-demand-model">the New Hospital Programme Demand Model</a>.
+      <p><a href="https://www.strategyunitwm.nhs.uk/">The Strategy Unit</a> has established a formal process to review, update, and maintain the set of TPMAs used in this app and <a href="https://www.strategyunitwm.nhs.uk/new-hospital-programme-demand-model">the OpenPlan hospital demand model</a>.
       If you have any thoughts about improving an existing TPMA or adding a new TPMA, then <a href="mailto:mlcsu.su.datascience@nhs.net?subject=Explore%20Opportunities%20to%20Reduce%20Hospital%20Care:%20TPMA%20suggestion">please get in touch</a> and we will feed your comments and ideas into this process.</p>
       </div>
                         <script data-bslib-card-init>bslib.Card.initializeAllCards();</script>
@@ -193,8 +195,8 @@
                         <div class="card-body bslib-gap-spacing html-fill-item html-fill-container" style="margin-top:auto;margin-bottom:auto;flex:1 1 auto;"><p>The primary data source is <a href="https://digital.nhs.uk/data-and-information/data-tools-and-services/data-services/hospital-episode-statistics"><strong>Hospital Episode Statistics (HES)</strong></a>.</p>
       <p>Data is shown for a given <strong>baseline</strong> financial year, which is currently 2024/25, though trend information is also shown.
       Counts of less than five are <strong>suppressed</strong>.</p>
-      <p>The data was <strong>prepared</strong> as part of the modelling process for the New Hospital Programme (NHP).
-      The <a href="https://connect.strategyunitwm.nhs.uk/nhp/project_information/">model project information website</a> contains further details, such as <a href="https://connect.strategyunitwm.nhs.uk/nhp/project_information/modelling_methodology/activity_mitigators/direct_standardisation_of_tpmas.html">age-sex standardisation</a> of TPMAs and how we <a href="https://connect.strategyunitwm.nhs.uk/nhp/project_information/data_extraction/deriving_hospital_catchments.html">derive hospital catchments</a> for rate calculations.</p>
+      <p>The data was <strong>prepared</strong> as part of the OpenPlan hospital demand model.
+      The <a href="https://connect.strategyunitwm.nhs.uk/nhp/project_information/">model documentation website</a> contains further details, such as <a href="https://connect.strategyunitwm.nhs.uk/nhp/project_information/modelling_methodology/activity_mitigators/direct_standardisation_of_tpmas.html">age-sex standardisation</a> of TPMAs and how we <a href="https://connect.strategyunitwm.nhs.uk/nhp/project_information/data_extraction/deriving_hospital_catchments.html">derive hospital catchments</a> for rate calculations.</p>
       <p>You can find the Python source code in <a href="https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/inputs_data">the inputs_data scripts</a> of <a href="https://github.com/The-Strategy-Unit/nhp_data">the open nhp_data GitHub repository</a>.</p>
       </div>
                         <script data-bslib-card-init>bslib.Card.initializeAllCards();</script>
@@ -203,14 +205,14 @@
                     <div class="bslib-grid-item bslib-gap-spacing html-fill-container">
                       <div class="card bslib-card bslib-mb-spacing bslib-card-input html-fill-item html-fill-container" data-bslib-card-init data-require-bs-caller="card()" data-require-bs-version="5" id="card_info_definitions">
                         <div class="card-header bslib-gap-spacing">Definitions</div>
-                        <div class="card-body bslib-gap-spacing html-fill-item html-fill-container" style="margin-top:auto;margin-bottom:auto;flex:1 1 auto;"><p>Visit <a href="https://connect.strategyunitwm.nhs.uk/nhp/project_information/">the New Hospital Programme (NHP) project information website</a> to:</p>
+                        <div class="card-body bslib-gap-spacing html-fill-item html-fill-container" style="margin-top:auto;margin-bottom:auto;flex:1 1 auto;"><p>Visit the <a href="https://connect.strategyunitwm.nhs.uk/nhp/project_information/">OpenPlan hospital demand model documentation site</a> to:</p>
       <ul>
       <li>view <strong>definitions</strong> for TPMAs related to <a href="https://connect.strategyunitwm.nhs.uk/nhp/project_information/modelling_methodology/activity_mitigators/inpatient_activity_mitigators.html">inpatients</a>, <a href="https://connect.strategyunitwm.nhs.uk/nhp/project_information/modelling_methodology/activity_mitigators/outpatient_activity_mitigators.html">outpatients</a> and <a href="https://connect.strategyunitwm.nhs.uk/nhp/project_information/modelling_methodology/activity_mitigators/ae_activity_mitigators.html">A&amp;E</a> hospital settings</li>
       <li>see a <a href="https://connect.strategyunitwm.nhs.uk/nhp/project_information/user_guide/mitigators_lookup.html"><strong>TPMA lookup</strong></a>, including names, codes and deprecation status</li>
       </ul>
       <p><strong>Peers</strong> are nearest statistical neighbours to the chosen unit.
       Peers for NHS provider trusts are from <a href="https://www.england.nhs.uk/applications/model-hospital/">the Model Health System</a>.
-      That list is incomplete, so specialist providers have been added in three groups (women’s and children’s, orthopaedic and neurology, other specialist), while UHB (RRK) and Croydon (RJ6) have been assigned peers from <a href="https://app.powerbi.com/view?r=eyJrIjoiMjdiOWQ4YTktNmNiNC00MmIwLThjNzktNWVmMmJmMzllNmViIiwidCI6IjUwZjYwNzFmLWJiZmUtNDAxYS04ODAzLTY3Mzc0OGU2MjllMiIsImMiOjh9">the NHP Trust Peer Finder Tool</a> (2019).
+      That list is incomplete, so specialist providers have been added in three groups (women’s and children’s, orthopaedic and neurology, other specialist), while University Hospitals Birmingham NHS Foundation Trust (RRK) and Croydon Health Services NHS Trust (RJ6) have been assigned peers from <a href="https://app.powerbi.com/view?r=eyJrIjoiMjdiOWQ4YTktNmNiNC00MmIwLThjNzktNWVmMmJmMzllNmViIiwidCI6IjUwZjYwNzFmLWJiZmUtNDAxYS04ODAzLTY3Mzc0OGU2MjllMiIsImMiOjh9">the NHP Trust Peer Finder Tool</a> (2019).
       Peers for local authorities are from the <a href="https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandwellbeing/adhocs/3048statisticalnearestneighboursforenglishuppertierandlowertierlocalauthorities">ONS</a> (2025).
       No peers are highlighted for ICBs.
       Note that there may be incomplete matches between datasets and peers given differences in the year they were derived.</p>
